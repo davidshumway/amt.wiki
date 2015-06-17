@@ -1,4 +1,3 @@
-``<meta name="google-site-verification" content="gJvw0FvoYar2Dc8IX5SmrgwVHhwfT-y9x7_Ji3rfTpc" />``
 
 A set of productivity tools for Workers on Amazon's Mechanical Turk.
 
