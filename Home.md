@@ -1,7 +1,9 @@
-A set of tools for Workers on Amazon's Mechanical Turk. Adds a Tools button and Tools Menu. The tools edit parts of the user…
-A set of tools for Workers on Amazon's Mechanical Turk.
 
-Adds a Tools button and Tools Menu. The tools edit parts of the user interface of the site, such as modifying the display of the job window. Other tools include a "Return and Accept" button, placing the cursor in the CAPTCHA text box, and so on.
+A set of productivity tools for Workers on Amazon's Mechanical Turk.
+
+Adds Tools button and menu. Allows modification of the user interface of the website, such as altering the display of the job window. Other tools include a "Return and Accept" button, placing the cursor in the CAPTCHA text box, and so on.
+
+✫ "Tools" button will appear on accepted tasks
 
 ✫ Modify the job window height
 
@@ -11,9 +13,11 @@ Adds a Tools button and Tools Menu. The tools edit parts of the user interface o
 
 ✫ Option to always accept the next job
 
-✫ When a CAPTCHA appears, place the cursor in CAPTCHA box
+✫ Option to disable any currently checked "Automatically accept the next HIT" checkbox
 
-✫ If CAPTCHA text is entered incorrectly, clears wrong answer from the CAPTCHA text box
+✫ Place the cursor in CAPTCHA text box when it appears
+
+✫ Clears wrong answer from the CAPTCHA text box if CAPTCHA text is entered incorrectly
 
 ✫ Show an alert notification on all job windows when any job window loads a CAPTCHA
 
