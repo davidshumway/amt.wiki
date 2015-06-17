@@ -1,4 +1,3 @@
-meta name="google-site-verification" content="gJvw0FvoYar2Dc8IX5SmrgwVHhwfT-y9x7_Ji3rfTpc"
 A set of productivity tools for Workers on Amazon's Mechanical Turk.
 
 Adds Tools button and menu. Allows modification of the user interface of the website, such as altering the display of the job window. Other tools include a "Return and Accept" button, placing the cursor in the CAPTCHA text box, and so on.
